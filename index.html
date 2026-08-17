@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORGED ATHLETES — The Toronto Decennial</title>
+<meta name="description" content="Forged Athletes presents the Toronto Decennial: a two-day city and country race held once every ten years, with official training for runners.">
+<link rel="stylesheet" href="https://use.typekit.net/oux6vwa.css">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo"><img src="assets/images/forge-athletics-logo.svg" alt="Forged Athletes logo"></span>
+  <div class="topbar-right">
+    <div class="search-wrap" id="searchWrap">
+      <input type="search" class="search-field" id="searchField" placeholder="Search…" tabindex="-1">
+      <button type="button" class="search-btn" id="searchBtn" aria-label="Search" aria-expanded="false" aria-controls="searchField">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M10 2a8 8 0 1 0 4.906 14.32l5.387 5.387a1 1 0 0 0 1.414-1.414l-5.387-5.387A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12A6 6 0 0 1 10 4z"/>
+        </svg>
+      </button>
+    </div>
+    <button class="burger" id="burgerBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <div class="nav-overlay__main">
+    <nav class="nav-overlay__links" aria-label="Primary navigation">
+      <a href="index.html" class="nav-overlay__link" data-image="assets/images/runner.jpg">Home</a>
+
+      <div class="nav-overlay__item">
+        <button type="button" class="nav-overlay__link nav-overlay__parent" data-image="assets/images/nuc.jpeg" aria-expanded="false" aria-controls="subTraining">
+          Training
+        </button>
+        <div class="nav-overlay__sublist" id="subTraining">
+          <a href="detail.html?program=strength" class="nav-overlay__sublink" data-image="assets/images/nuc.jpeg">City Speed</a>
+          <a href="detail.html?program=conditioning" class="nav-overlay__sublink" data-image="assets/images/g-1.jpg">Country Endurance</a>
+          <a href="detail.html?program=mobility" class="nav-overlay__sublink" data-image="assets/images/g-4.jpg">Hill Strength</a>
+          <a href="detail.html?program=recovery" class="nav-overlay__sublink" data-image="assets/images/g-2.jpg">Recovery &amp; Repeat</a>
+          <a href="detail.html?program=competition" class="nav-overlay__sublink" data-image="assets/images/g-3.jpg">Race Preparation</a>
+        </div>
+      </div>
+
+      <a href="about.html" class="nav-overlay__link" data-image="assets/images/g-1.jpg">Our Story</a>
+      <a href="index.html#results" class="nav-overlay__link" data-image="assets/images/g-3.jpg">Champions</a>
+      <a href="contact.html" class="nav-overlay__link" data-image="assets/images/g-2.jpg">Contact</a>
+    </nav>
+
+    <div class="nav-overlay__image" id="navImage" aria-hidden="true">
+      <div class="nav-overlay__image-layer"></div>
+      <div class="nav-overlay__image-layer"></div>
+    </div>
+  </div>
+ 
+  <div class="nav-overlay__foot">
+    <form class="nav-overlay__sub">
+      <p>Race news, route sessions and 2028 updates.</p>
+      <input type="email" placeholder="Email address" aria-label="Email address" required>
+      <button type="submit" aria-label="Subscribe">&#8594;</button>
+    </form>
+
+    <div class="nav-overlay__contact">
+      <a href="tel:+14165551968">416 555 1968</a>
+      <a href="mailto:race@forged-athletes.com">race@forged-athletes.com</a>
+    </div>
+
+    <div class="nav-overlay__social">
+      <a href="#">Instagram</a>
+      <a href="#">Strava</a>
+    </div>
+  </div>
+</div>
+
+<div class="hero-wrap">
+  <div class="hero-left">
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source src="assets/videos/main.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <span class="cap">[ VIDEO — ATHLETE, MID-LIFT ]</span>
+    <div class="content">
+      <h1 class="condensed">TRAIN<br>LIKE THE<br>CLOCK'S<br>OUT.</h1>
+      <div class="sub">TWELVE WEEKS. NO PACE GROUPS.</div> 
+      <div class="name">— Forged Athletes, Est. 2019</div>
+    </div>
+  </div>
+
+<div class="explore-band">
+  <div class="eb-left">
+    <div class="eb-label">EXPLORE</div>
+    <div class="eb-step">
+      <span class="eb-num condensed">01</span>
+      <span class="eb-line"></span>
+    </div>
+  </div>
+  <div class="eb-strip">NEXT: THE ROUTE</div>
+  <div class="eb-main">
+    <div class="eb-head">
+      <h2 class="condensed">Discover the race</h2>
+      <div class="eb-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+    <div class="eb-cols">
+      <div class="eb-col">
+        <div class="eb-col-label">Format</div>
+        <div class="eb-col-val">2 days<br>1 combined time</div>
+      </div>
+      <div class="eb-col">
+        <div class="eb-col-label">Day one</div>
+        <div class="eb-col-val">Toronto city stage<br>Road, crowds &amp; climbs</div>
+      </div>
+      <div class="eb-col">
+        <div class="eb-col-label">Day two</div>
+        <div class="eb-col-val">Country stage<br>Trail, distance &amp; terrain</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="route-map-wrap">
+  <div class="rm-stage">
+  <div class="route-map" id="routeMap">
+    <div class="rm-photo">
+      <div class="rm-photo-layer rm-photo-layer--a visible"></div>
+      <div class="rm-photo-layer rm-photo-layer--b"></div>
+    </div>
+
+    <!-- Positions measured against the glowing route pixels in map.jpg so each pin sits exactly on the line -->
+    <button class="rm-marker" style="left:62.93%;top:52.29%" data-idx="0" data-phase="FINISH TRAIL" data-week="DAY 02 · COUNTRY" data-desc="Open ground and tired legs lead to one finish line. The lowest combined time decides the champion.">
+      <span class="rm-idx">05</span>
+      <svg class="rm-pin" viewBox="0 0 24 32" aria-hidden="true">
+        <path class="rm-pin-shape" d="M12 0C5.373 0 0 5.373 0 12c0 9 12 20 12 20s12-11 12-20C24 5.373 18.627 0 12 0z"/>
+        <circle class="rm-pin-hole" cx="12" cy="12" r="4.5"/>
+      </svg>
+    </button>
+    <button class="rm-marker" style="left:66.52%;top:23.80%" data-idx="1" data-phase="COUNTRY GATE" data-week="DAY 02 · COUNTRY" data-desc="The second morning begins at Toronto's edge. Roads narrow, buildings fall away and the race changes character.">
+      <span class="rm-idx">04</span>
+      <svg class="rm-pin" viewBox="0 0 24 32" aria-hidden="true">
+        <path class="rm-pin-shape" d="M12 0C5.373 0 0 5.373 0 12c0 9 12 20 12 20s12-11 12-20C24 5.373 18.627 0 12 0z"/>
+        <circle class="rm-pin-hole" cx="12" cy="12" r="4.5"/>
+      </svg>
+    </button>
+    <button class="rm-marker" style="left:82.03%;top:26.04%" data-idx="2" data-phase="CITY CLIMB" data-week="DAY 01 · CITY" data-desc="The opening stage ends with its defining test: climbing hard without spending tomorrow's legs.">
+      <span class="rm-idx">03</span>
+      <svg class="rm-pin" viewBox="0 0 24 32" aria-hidden="true">
+        <path class="rm-pin-shape" d="M12 0C5.373 0 0 5.373 0 12c0 9 12 20 12 20s12-11 12-20C24 5.373 18.627 0 12 0z"/>
+        <circle class="rm-pin-hole" cx="12" cy="12" r="4.5"/>
+      </svg>
+    </button>
+    <button class="rm-marker" style="left:87.07%;top:51.33%" data-idx="3" data-phase="HARBOURFRONT" data-week="DAY 01 · CITY" data-desc="A fast section beside Lake Ontario where the crowd closes in and early pacing begins to matter.">
+      <span class="rm-idx">02/06</span>
+      <svg class="rm-pin" viewBox="0 0 24 32" aria-hidden="true">
+        <path class="rm-pin-shape" d="M12 0C5.373 0 0 5.373 0 12c0 9 12 20 12 20s12-11 12-20C24 5.373 18.627 0 12 0z"/>
+        <circle class="rm-pin-hole" cx="12" cy="12" r="4.5"/>
+      </svg>
+    </button>
+    <button class="rm-marker active" style="left:86.02%;top:75.45%" data-idx="4" data-phase="START LINE" data-week="DAY 01 · CITY" data-desc="The field gathers in downtown Toronto before sunrise for the faster, tactical opening stage.">
+      <span class="rm-idx">01</span>
+      <svg class="rm-pin" viewBox="0 0 24 32" aria-hidden="true">
+        <path class="rm-pin-shape" d="M12 0C5.373 0 0 5.373 0 12c0 9 12 20 12 20s12-11 12-20C24 5.373 18.627 0 12 0z"/>
+        <circle class="rm-pin-hole" cx="12" cy="12" r="4.5"/>
+      </svg>
+    </button>
+  </div>
+
+    <div class="rm-tooltip" id="rmTooltip">
+      <span class="rm-label">[ OFFICIAL RACE ROUTE ]</span>
+      <div class="rm-tooltip-idx" id="rmTooltipIdx">/ 01</div>
+      <h2 class="rm-tooltip-phase condensed" id="rmTooltipPhase">START LINE</h2>
+      <div class="rm-tooltip-week" id="rmTooltipWeek">DAY 01 · CITY</div>
+      <div class="rm-tooltip-desc" id="rmTooltipDesc">The field gathers in downtown Toronto before sunrise for the faster, tactical opening stage.</div>
+    </div>
+  </div>
+
+  <div class="rm-scrubber">
+    <span class="rm-scrubber-label">CITY</span>
+    <div class="rm-scrubber-track">
+      <div class="rm-scrubber-fill" id="rmScrubberFill"></div>
+      <div class="rm-scrubber-ticks" id="rmTicks"></div>
+    </div>
+    <span class="rm-scrubber-label">COUNTRY</span>
+  </div>
+</div>
+
+<div class="gallery-wrap">
+  <section class="gallery">
+
+    <a class="gpanel" href="detail.html?program=strength">
+      <div class="gpanel__media" style="background-image:url('assets/images/nuc.jpeg')"></div>
+      <header class="gpanel__head">
+        <div>
+          <span class="g-idx">01 / 05</span>
+          <h2 class="gname">Speed</h2>
+          <div class="gsub">Road Pace &amp; Efficiency</div>
+        </div>
+      </header>
+    </a>
+
+    <a class="gpanel" href="detail.html?program=conditioning">
+      <div class="gpanel__media" style="background-image:url('assets/images/g-1.jpg')"></div>
+      <header class="gpanel__head">
+        <div>
+          <span class="g-idx">02 / 05</span>
+          <h2 class="gname">Endurance</h2>
+          <div class="gsub">Distance &amp; Terrain</div>
+        </div>
+      </header>
+    </a>
+
+    <a class="gpanel" href="detail.html?program=mobility">
+      <div class="gpanel__media" style="background-image:url('assets/images/g-4.jpg')"></div>
+      <header class="gpanel__head">
+        <div>
+          <span class="g-idx">03 / 05</span>
+          <h2 class="gname">Hills</h2>
+          <div class="gsub">Climbing &amp; Control</div>
+        </div>
+      </header>
+    </a>
+
+    <a class="gpanel" href="detail.html?program=recovery">
+      <div class="gpanel__media" style="background-image:url('assets/images/g-2.jpg')"></div>
+      <header class="gpanel__head">
+        <div>
+          <span class="g-idx">04 / 05</span>
+          <h2 class="gname">Recovery</h2>
+          <div class="gsub">The Second Morning</div>
+        </div>
+      </header>
+    </a>
+
+    <a class="gpanel" href="detail.html?program=competition">
+      <div class="gpanel__media" style="background-image:url('assets/images/g-3.jpg')"></div>
+      <header class="gpanel__head">
+        <div>
+          <span class="g-idx">05 / 05</span>
+          <h2 class="gname">Race Prep</h2>
+          <div class="gsub">Route &amp; Weekend Plan</div>
+        </div>
+      </header>
+    </a>
+
+  </section>
+</div>
+
+<div class="rc-pin" id="results">
+  <div class="rc-wrap">
+    <div class="rc-viewport" id="rcViewport">
+      <div class="rc-year-wrap" aria-hidden="true">
+        <span class="condensed rc-year" id="rcYear"></span>
+        <span class="rc-eyebrow">Champions</span>
+      </div>
+      <div class="rc-track" id="rcTrack">
+        <button class="rc-card" data-idx="0" data-year="1968" data-name="Mara Voss" data-desc="Stayed with the city leaders, then took control in open country to become the first Decennial champion." data-detail="case-study-mara-voss.html" style="background-image:url('assets/images/Heritage1.jpg')" aria-label="1968 — Mara Voss"></button>
+        <button class="rc-card" data-idx="1" data-year="1978" data-name="Devon Ashcroft" data-desc="A patient first day left enough in reserve to win a rain-soaked country stage." data-detail="case-study-devon-ashcroft.html" style="background-image:url('assets/images/Heritage2.jpg')" aria-label="1978 — Devon Ashcroft"></button>
+        <button class="rc-card" data-idx="2" data-year="1988" data-name="Priya Kessler" data-desc="Finished near the front on both days and proved that the Decennial rewards balance above outright speed." data-detail="case-study-priya-kessler.html" style="background-image:url('assets/images/Heritage3.jpg')" aria-label="1988 — Priya Kessler"></button>
+        <button class="rc-card" data-idx="3" data-year="1998" data-name="Ruben Castellano" data-desc="Recovered from a difficult city stage with the strongest second-day performance of the decade." data-detail="case-study-ruben-castellano.html" style="background-image:url('assets/images/Heritage4.jpg')" aria-label="1998 — Ruben Castellano"></button>
+        <button class="rc-card" data-idx="4" data-year="2008" data-name="Nadia Okafor" data-desc="Years spent running the Toronto route turned local knowledge into an unforgettable home victory." data-detail="case-study-nadia-okafor.html" style="background-image:url('assets/images/Heritage5.jpg')" aria-label="2008 — Nadia Okafor"></button>
+        <button class="rc-card" data-idx="5" data-year="2018" data-name="Theo Lindqvist" data-desc="Attacked the city without surrendering the country stage. His combined record is the mark for 2028." data-detail="case-study.html" style="background-image:url('assets/images/Heritage6.jpg')" aria-label="2018 — Theo Lindqvist"></button>
+      </div>
+    </div>
+    <div class="rc-caption">
+      <h2 class="rc-name" id="rcName"></h2>
+      <p class="rc-desc" id="rcDesc"></p>
+    </div>
+  </div>
+</div>
+
+<div class="quote">
+  <span class="tag">[ FROM THE ARCHIVE ]</span>
+  <p>"You can win the city and still lose the race. The second morning always tells the truth."</p>
+</div>
+
+<div class="contact">
+  <h2 class="condensed">THE ROAD TO<br>2028 IS OPEN.</h2>
+  <button class="btn">JOIN THE RACE LIST</button>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="sf-top">
+    <span class="sf-logo"><img src="assets/images/forge-athletics-logo.svg" alt="Forged Athletes logo"></span>
+    <div class="sf-contact">
+      <a href="tel:+14165551968">416 555 1968</a>
+      <a href="mailto:race@forged-athletes.com">race@forged-athletes.com</a>
+    </div>
+  </div>
+
+  <div class="sf-divider"></div>
+
+  <div class="sf-main">
+    <div class="sf-intro">
+      <p>Official training for a two-day city and country race<br>held once every ten years.</p>
+      <button class="sf-portal">2028 RACE LIST</button>
+    </div>
+
+    <nav class="sf-col">
+      <div class="sf-col-head">Navigation</div>
+      <a href="#">The Race</a>
+      <a href="about.html">Our Story</a>
+      <a href="#results">Champions</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <nav class="sf-col">
+      <div class="sf-col-head">Follow us</div>
+      <a href="#">Instagram</a>
+      <a href="#">Strava</a>
+    </nav>
+
+    <nav class="sf-col">
+      <div class="sf-col-head">Legal</div>
+      <a href="#">Terms &amp; Conditions</a>
+      <a href="#">Privacy Policy</a>
+    </nav>
+  </div>
+
+  <div class="sf-bottom">
+    <span>Copyright © Forged Athletes 2026</span>
+    <span class="sf-bottom-right">CITY · COUNTRY · ONE COMBINED TIME <a href="#" class="sf-top-link">Back to top ↑</a></span>
+  </div>
+
+  <div class="sf-bar"></div>
+</footer>
+
+<div class="cm-overlay" id="contactModal" aria-hidden="true">
+  <div class="cm-card">
+    <div class="cm-panel cm-panel--form" id="cmFormPanel">
+      <button type="button" class="cm-close" id="cmClose" aria-label="Close">&times;</button>
+      <h3 class="cm-title">Get in touch</h3>
+      <form class="cm-form" id="cmForm" novalidate>
+        <label class="cm-field">
+          <span class="cm-label">Name</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label class="cm-field">
+          <span class="cm-label">Email</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="cm-field">
+          <span class="cm-label">Company</span>
+          <input type="text" name="company" autocomplete="organization">
+        </label>
+        <label class="cm-field">
+          <span class="cm-label">Interested in</span>
+          <select name="interest">
+            <option value="">Select an interest</option>
+            <option>2028 race entry</option>
+            <option>City Speed</option>
+            <option>Country Endurance</option>
+            <option>Hill Strength</option>
+            <option>Recovery &amp; Repeat</option>
+            <option>Race Preparation</option>
+          </select>
+        </label>
+        <label class="cm-field cm-field--message">
+          <span class="cm-label">Message</span>
+          <textarea name="message" rows="3"></textarea>
+        </label>
+        <div class="cm-send-row">
+          <button type="submit" class="cm-send" aria-label="Send">
+            <span>SEND</span>
+            <span class="cm-send-icon" aria-hidden="true">&#8594;</span>
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <div class="cm-panel cm-panel--thanks" id="cmThanksPanel">
+      <button type="button" class="cm-close cm-close--light" id="cmClose2" aria-label="Close">&times;</button>
+      <h3 class="cm-thanks-title condensed">Thank<br>You.</h3>
+      <div class="cm-thanks-divider"></div>
+      <p class="cm-thanks-sub">We'll be in touch shortly.</p>
+      <button type="button" class="cm-next" id="cmNext">
+        <span>DONE</span>
+        <span class="cm-next-icon" aria-hidden="true">&#8594;</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>

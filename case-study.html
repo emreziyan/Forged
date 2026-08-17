@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORGED ATHLETES — Champion Archive: Theo Lindqvist</title>
+<meta name="description" content="Theo Lindqvist set the Toronto Decennial combined course record in 2018, the mark the 2028 field will chase.">
+<link rel="stylesheet" href="https://use.typekit.net/oux6vwa.css">
+<link rel="stylesheet" href="style.css?v=8">
+<style>
+  /* ===== CHAMPION CASE STUDY PAGE (layout mirrors the reference template 1:1) ===== */
+  .cs-page{ width:100%; }
+  .cs-page{
+    --ink:#111;
+    --muted:rgba(17,17,17,.5);
+    --soft-text:rgba(17,17,17,.62);
+    --line:rgba(17,17,17,.12);
+    --paper:#F7F7F7;
+    --accent:#E8321F;
+  }
+  .cs-shell{ width:88vw; margin-inline:auto; }
+
+  .cs-hero{ padding:70px 0 115px; }
+  .cs-hero h1{
+    font-family:Helvetica, Arial, sans-serif;
+    font-weight:900;
+    font-size:clamp(58px,8.15vw,94px);
+    line-height:.98;
+    letter-spacing:-.03em;
+    margin:0 0 54px;
+    color:var(--ink);
+  }
+  .cs-line-mask{ display:block; overflow:hidden; }
+  .cs-hero-line{ display:inline; }
+  .cs-muted{ color:var(--muted); }
+
+  .cs-intro-grid{ display:grid; grid-template-columns:1.18fr .88fr; gap:44px; align-items:stretch; }
+  .cs-portrait-wrap{ height:294px; border-radius:2px; overflow:hidden; background:#242424; }
+  .cs-portrait-wrap img{ width:100%; height:100%; display:block; object-fit:cover; object-position:center 30%; }
+  .cs-intro-copy{ display:flex; flex-direction:column; align-items:flex-start; }
+  .cs-intro-copy p{ margin:1px 0 0; font-size:20px; line-height:1.27; color:var(--soft-text); max-width:410px; letter-spacing:-.005em; }
+  .cs-intro-copy .btn{ margin-top:auto; }
+
+  .cs-history{ display:grid; grid-template-columns:1.02fr 1fr; gap:75px; padding:15px 0 126px; align-items:start; }
+  .cs-history h2{
+    font-family:Helvetica, Arial, sans-serif; font-weight:900;
+    font-size:clamp(45px,6vw,64px); line-height:1.01; letter-spacing:-.01em; margin:0; color:var(--ink);
+  }
+  .cs-role-list{ margin-top:-3px; }
+  .cs-role-row{ border-bottom:1px solid var(--line); padding:0 0 21px; min-height:101px; display:flex; align-items:flex-start; justify-content:space-between; gap:20px; }
+  .cs-role-row + .cs-role-row{ padding-top:22px; }
+  .cs-role-row h3{ font-size:19px; letter-spacing:-.01em; margin:0 0 11px; color:var(--ink); font-weight:700; }
+  .cs-role-row p, .cs-role-row time{ margin:0; color:var(--soft-text); font-size:16px; }
+  .cs-role-row time{ align-self:center; white-space:nowrap; }
+
+  @media(max-width:900px){
+    .cs-hero h1{ font-size:8.3vw; }
+    .cs-intro-grid{ gap:34px; }
+    .cs-intro-copy p{ font-size:18px; }
+    .cs-history{ gap:44px; }
+  }
+
+  @media(max-width:720px){
+    .cs-shell{ width:min(100% - 32px, 950px); }
+    .cs-hero{ padding:47px 0 88px; }
+    .cs-hero h1{ font-size:clamp(47px,14.6vw,70px); letter-spacing:-.03em; line-height:.99; margin-bottom:37px; }
+    .cs-hero h1 .cs-line-mask:first-child .cs-hero-line:last-child{ display:block; }
+    .cs-intro-grid{ grid-template-columns:1fr; gap:27px; }
+    .cs-portrait-wrap{ height:auto; aspect-ratio:1.45; }
+    .cs-intro-copy p{ font-size:18px; line-height:1.35; }
+    .cs-intro-copy .btn{ margin-top:30px; }
+    .cs-history{ grid-template-columns:1fr; gap:47px; padding-bottom:102px; }
+    .cs-history h2{ font-size:clamp(44px,13.5vw,62px); }
+    .cs-role-row{ min-height:94px; }
+    .cs-role-row h3{ font-size:18px; }
+  }
+
+  @media(max-width:420px){
+    .cs-hero h1{ font-size:14.1vw; }
+    .cs-role-row time{ font-size:14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo"><a href="index.html"><img src="assets/images/forge-athletics-logo.svg" alt="Forged Athletes logo"></a></span>
+  <div class="topbar-right">
+    <div class="search-wrap" id="searchWrap">
+      <input type="search" class="search-field" id="searchField" placeholder="Search…" tabindex="-1">
+      <button type="button" class="search-btn" id="searchBtn" aria-label="Search" aria-expanded="false" aria-controls="searchField">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M10 2a8 8 0 1 0 4.906 14.32l5.387 5.387a1 1 0 0 0 1.414-1.414l-5.387-5.387A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12A6 6 0 0 1 10 4z"/>
+        </svg>
+      </button>
+    </div>
+    <button class="burger" id="burgerBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <div class="nav-overlay__main">
+    <nav class="nav-overlay__links" aria-label="Primary navigation">
+      <a href="index.html" class="nav-overlay__link" data-image="assets/images/runner.jpg">Home</a>
+
+      <div class="nav-overlay__item">
+        <button type="button" class="nav-overlay__link nav-overlay__parent" data-image="assets/images/nuc.jpeg" aria-expanded="false" aria-controls="subTraining">
+          Training
+        </button>
+        <div class="nav-overlay__sublist" id="subTraining">
+          <a href="detail.html?program=strength" class="nav-overlay__sublink" data-image="assets/images/nuc.jpeg">City Speed</a>
+          <a href="detail.html?program=conditioning" class="nav-overlay__sublink" data-image="assets/images/g-1.jpg">Country Endurance</a>
+          <a href="detail.html?program=mobility" class="nav-overlay__sublink" data-image="assets/images/g-4.jpg">Hill Strength</a>
+          <a href="detail.html?program=recovery" class="nav-overlay__sublink" data-image="assets/images/g-2.jpg">Recovery &amp; Repeat</a>
+          <a href="detail.html?program=competition" class="nav-overlay__sublink" data-image="assets/images/g-3.jpg">Race Preparation</a>
+        </div>
+      </div>
+
+      <a href="about.html" class="nav-overlay__link" data-image="assets/images/g-1.jpg">Our Story</a>
+      <a href="index.html#results" class="nav-overlay__link" data-image="assets/images/g-3.jpg">Champions</a>
+      <a href="contact.html" class="nav-overlay__link" data-image="assets/images/g-2.jpg">Contact</a>
+    </nav>
+
+    <div class="nav-overlay__image" id="navImage" aria-hidden="true">
+      <div class="nav-overlay__image-layer"></div>
+      <div class="nav-overlay__image-layer"></div>
+    </div>
+  </div>
+
+  <div class="nav-overlay__foot">
+    <form class="nav-overlay__sub">
+      <p>Race news, route sessions and 2028 updates.</p>
+      <input type="email" placeholder="Email address" aria-label="Email address" required>
+      <button type="submit" aria-label="Subscribe">&#8594;</button>
+    </form>
+
+    <div class="nav-overlay__contact">
+      <a href="tel:+14165551968">416 555 1968</a>
+      <a href="mailto:race@forged-athletes.com">race@forged-athletes.com</a>
+    </div>
+
+    <div class="nav-overlay__social">
+      <a href="#">Instagram</a>
+      <a href="#">Strava</a>
+    </div>
+  </div>
+</div>
+
+<main class="cs-page">
+
+  <section class="cs-hero cs-shell" id="top">
+    <h1 aria-label="Champion of 2018, Theo Lindqvist">
+      <span class="cs-line-mask"><span class="cs-hero-line cs-muted">Champion of 2018</span></span>
+      <span class="cs-line-mask"><span class="cs-hero-line">Theo Lindqvist</span></span>
+    </h1>
+    <div class="cs-intro-grid">
+      <div class="cs-portrait-wrap">
+        <img src="assets/images/Heritage6.jpg" alt="Archive portrait of 2018 Toronto Decennial champion Theo Lindqvist">
+      </div>
+      <div class="cs-intro-copy">
+        <p>Theo Lindqvist arrived with enough road speed to attack Toronto and enough discipline to stop before the city stage became too expensive. He returned the next morning and completed the fastest combined performance in race history.</p>
+        <a class="btn" href="contact.html">Prepare for 2028</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-history cs-shell" id="training-history">
+    <h2>Race<br>Record</h2>
+    <div class="cs-role-list">
+      <article class="cs-role-row">
+        <div>
+          <h3>A Fast Opening</h3>
+          <p>Stayed with the city leaders while holding a pre-set limit on the steepest section of Day One.</p>
+        </div>
+        <time>2018</time>
+      </article>
+      <article class="cs-role-row">
+        <div>
+          <h3>The Planned Recovery</h3>
+          <p>Followed the rehearsed food, fluid and sleep routine instead of extending the first-day celebration.</p>
+        </div>
+        <time>NIGHT 01</time>
+      </article>
+      <article class="cs-role-row">
+        <div>
+          <h3>Country Under Control</h3>
+          <p>Built the pace gradually across Day Two and reached the final trail without a late slowdown.</p>
+        </div>
+        <time>DAY 02</time>
+      </article>
+      <article class="cs-role-row">
+        <div>
+          <h3>The Current Record</h3>
+          <p>Set the combined benchmark that will remain untouched until the seventh edition begins.</p>
+        </div>
+        <time>2018</time>
+      </article>
+    </div>
+  </section>
+
+
+
+</main>
+
+<div class="quote">
+  <span class="tag">[ FROM THE ARCHIVE ]</span>
+  <p>"The first day writes the question. The second day gives the answer."</p>
+</div>
+
+<div class="contact">
+  <h2 class="condensed">THE ROAD TO<br>2028 IS OPEN.</h2>
+  <button class="btn">JOIN THE RACE LIST</button>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="sf-top">
+    <span class="sf-logo"><img src="assets/images/forge-athletics-logo.svg" alt="Forged Athletes logo"></span>
+    <div class="sf-contact">
+      <a href="tel:+14165551968">416 555 1968</a>
+      <a href="mailto:race@forged-athletes.com">race@forged-athletes.com</a>
+    </div>
+  </div>
+
+  <div class="sf-divider"></div>
+
+  <div class="sf-main">
+    <div class="sf-intro">
+      <p>Official training for a two-day city and country race<br>held once every ten years.</p>
+      <button class="sf-portal">2028 RACE LIST</button>
+    </div>
+
+    <nav class="sf-col">
+      <div class="sf-col-head">Navigation</div>
+      <a href="index.html">The Race</a>
+      <a href="about.html">Our Story</a>
+      <a href="index.html#results">Champions</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <nav class="sf-col">
+      <div class="sf-col-head">Follow us</div>
+      <a href="#">Instagram</a>
+      <a href="#">Strava</a>
+    </nav>
+
+    <nav class="sf-col">
+      <div class="sf-col-head">Legal</div>
+      <a href="#">Terms &amp; Conditions</a>
+      <a href="#">Privacy Policy</a>
+    </nav>
+  </div>
+
+  <div class="sf-bottom">
+    <span>Copyright © Forged Athletes 2026</span>
+    <span class="sf-bottom-right">CITY · COUNTRY · ONE COMBINED TIME <a href="#" class="sf-top-link">Back to top ↑</a></span>
+  </div>
+
+  <div class="sf-bar"></div>
+</footer>
+
+<div class="cm-overlay" id="contactModal" aria-hidden="true">
+  <div class="cm-card">
+    <div class="cm-panel cm-panel--form" id="cmFormPanel">
+      <button type="button" class="cm-close" id="cmClose" aria-label="Close">&times;</button>
+      <h3 class="cm-title">Get in touch</h3>
+      <form class="cm-form" id="cmForm" novalidate>
+        <label class="cm-field">
+          <span class="cm-label">Name</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label class="cm-field">
+          <span class="cm-label">Email</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="cm-field">
+          <span class="cm-label">Company</span>
+          <input type="text" name="company" autocomplete="organization">
+        </label>
+        <label class="cm-field">
+          <span class="cm-label">Interested in</span>
+          <select name="interest">
+            <option value="">Select an interest</option>
+            <option>2028 race entry</option>
+            <option>City Speed</option>
+            <option>Country Endurance</option>
+            <option>Hill Strength</option>
+            <option>Recovery &amp; Repeat</option>
+            <option>Race Preparation</option>
+          </select>
+        </label>
+        <label class="cm-field cm-field--message">
+          <span class="cm-label">Message</span>
+          <textarea name="message" rows="3"></textarea>
+        </label>
+        <div class="cm-send-row">
+          <button type="submit" class="cm-send" aria-label="Send">
+            <span>SEND</span>
+            <span class="cm-send-icon" aria-hidden="true">&#8594;</span>
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <div class="cm-panel cm-panel--thanks" id="cmThanksPanel">
+      <button type="button" class="cm-close cm-close--light" id="cmClose2" aria-label="Close">&times;</button>
+      <h3 class="cm-thanks-title condensed">Thank<br>You.</h3>
+      <div class="cm-thanks-divider"></div>
+      <p class="cm-thanks-sub">We'll be in touch shortly.</p>
+      <button type="button" class="cm-next" id="cmNext">
+        <span>DONE</span>
+        <span class="cm-next-icon" aria-hidden="true">&#8594;</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>

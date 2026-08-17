@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Forged Athletes about the 2028 Toronto Decennial, official route sessions, runner training, volunteering or archive contributions.">
+<title>FORGED ATHLETES — Contact</title>
+<link rel="stylesheet" href="https://use.typekit.net/oux6vwa.css">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body class="fd-body">
+
+<header class="topbar">
+  <span class="logo"><a href="index.html"><img src="assets/images/forge-athletics-logo.svg" alt="Forged Athletes logo"></a></span>
+  <div class="topbar-right">
+    <div class="search-wrap" id="searchWrap">
+      <input type="search" class="search-field" id="searchField" placeholder="Search…" tabindex="-1">
+      <button type="button" class="search-btn" id="searchBtn" aria-label="Search" aria-expanded="false" aria-controls="searchField">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M10 2a8 8 0 1 0 4.906 14.32l5.387 5.387a1 1 0 0 0 1.414-1.414l-5.387-5.387A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12A6 6 0 0 1 10 4z"/>
+        </svg>
+      </button>
+    </div>
+    <button class="burger" id="burgerBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <div class="nav-overlay__main">
+    <nav class="nav-overlay__links" aria-label="Primary navigation">
+      <a href="index.html" class="nav-overlay__link" data-image="assets/images/runner.jpg">Home</a>
+      <div class="nav-overlay__item">
+        <button type="button" class="nav-overlay__link nav-overlay__parent" data-image="assets/images/nuc.jpeg" aria-expanded="false" aria-controls="subTraining">Training</button>
+        <div class="nav-overlay__sublist" id="subTraining">
+          <a href="detail.html?program=strength" class="nav-overlay__sublink" data-image="assets/images/nuc.jpeg">City Speed</a>
+          <a href="detail.html?program=conditioning" class="nav-overlay__sublink" data-image="assets/images/g-1.jpg">Country Endurance</a>
+          <a href="detail.html?program=mobility" class="nav-overlay__sublink" data-image="assets/images/g-4.jpg">Hill Strength</a>
+          <a href="detail.html?program=recovery" class="nav-overlay__sublink" data-image="assets/images/g-2.jpg">Recovery &amp; Repeat</a>
+          <a href="detail.html?program=competition" class="nav-overlay__sublink" data-image="assets/images/g-3.jpg">Race Preparation</a>
+        </div>
+      </div>
+      <a href="about.html" class="nav-overlay__link" data-image="assets/images/g-1.jpg">Our Story</a>
+      <a href="index.html#results" class="nav-overlay__link" data-image="assets/images/g-3.jpg">Champions</a>
+      <a href="contact.html" class="nav-overlay__link" data-image="assets/images/g-2.jpg">Contact</a>
+    </nav>
+    <div class="nav-overlay__image" id="navImage" aria-hidden="true">
+      <div class="nav-overlay__image-layer"></div>
+      <div class="nav-overlay__image-layer"></div>
+    </div>
+  </div>
+  <div class="nav-overlay__foot">
+    <form class="nav-overlay__sub">
+      <p>Race news, route sessions and 2028 updates.</p>
+      <input type="email" placeholder="Email address" aria-label="Email address" required>
+      <button type="submit" aria-label="Subscribe">&#8594;</button>
+    </form>
+    <div class="nav-overlay__contact">
+      <a href="tel:+14165551968">416 555 1968</a>
+      <a href="mailto:race@forged-athletes.com">race@forged-athletes.com</a>
+    </div>
+    <div class="nav-overlay__social"><a href="#">Instagram</a><a href="#">Strava</a></div>
+  </div>
+</div>
+
+<main class="fd-page ct-page">
+  <section class="ct-hero fd-shell">
+    <div class="ct-grid">
+      <div class="ct-copy">
+        <p class="fd-kicker">⚙ Get in Touch</p>
+        <h1>Find Your Place<br>In The Race</h1>
+        <p class="ct-copy-text">Ask about 2028 entry, official route sessions, runner training, volunteering or the Decennial archive. Every enquiry is read by a member of the Toronto team.</p>
+      </div>
+
+      <form class="ct-form" id="ctForm" novalidate>
+        <div class="ct-field-row">
+          <div class="ct-field">
+            <input type="text" name="firstName" placeholder="First Name*" required>
+          </div>
+          <div class="ct-field">
+            <input type="text" name="lastName" placeholder="Last Name*" required>
+          </div>
+        </div>
+        <div class="ct-field-row">
+          <div class="ct-field">
+            <input type="email" name="email" placeholder="Email Address*" required>
+          </div>
+          <div class="ct-field">
+            <input type="text" name="company" placeholder="Running Club (optional)">
+          </div>
+        </div>
+        <div class="ct-field">
+          <input type="tel" name="phone" placeholder="Phone Number*" required>
+        </div>
+        <div class="ct-field">
+          <select name="interest" required>
+            <option value="" disabled selected hidden>What are you interested in?</option>
+            <option value="race-entry">2028 race entry</option>
+            <option value="strength">City Speed training</option>
+            <option value="conditioning">Country Endurance training</option>
+            <option value="mobility">Hill Strength training</option>
+            <option value="recovery">Recovery &amp; Repeat</option>
+            <option value="competition">Race Preparation</option>
+            <option value="volunteering">Volunteering</option>
+            <option value="archive">Archive or media</option>
+            <option value="not-sure">Not sure yet</option>
+          </select>
+        </div>
+        <div class="ct-field">
+          <textarea name="message" placeholder="Tell us what you are preparing for" rows="1"></textarea>
+        </div>
+
+        <div class="ct-consent">
+          <input type="checkbox" id="ctConsent" name="consent" required>
+          <label for="ctConsent">By clicking submit, I agree to the <a href="#">processing of personal data.</a></label>
+        </div>
+
+        <div class="ct-submit-row">
+          <button type="submit" class="ct-submit">Submit Inquiry <span>&#8226;</span></button>
+          <span class="ct-submit-note" id="ctSubmitNote">Thanks — the Forged Athletes team will be in touch shortly.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="ct-map fd-shell" aria-labelledby="ctMapTitle">
+    <h2 class="sr-only" id="ctMapTitle">Forged Athletes Contact Locations</h2>
+
+    <div class="ct-locations" id="ctLocations">
+      <article class="ct-location-row active" data-loc="toronto">
+        <h3 class="ct-location-name">Toronto Race Office</h3>
+        <p class="ct-location-address">Toronto, Ontario, Canada<br>Visits by appointment</p>
+        <p class="ct-location-contact">Phone: 416 555 1968<br>Email: race@forged-athletes.com</p>
+      </article>
+      <article class="ct-location-row" data-loc="europe">
+        <h3 class="ct-location-name">Europe Training Hub</h3>
+        <p class="ct-location-address">Berlin, Germany<br>Regional runner support</p>
+        <p class="ct-location-contact">Training plans and race preparation<br>Email: europe@forged-athletes.com</p>
+      </article>
+      <article class="ct-location-row" data-loc="singapore">
+        <h3 class="ct-location-name">Asia Training Hub</h3>
+        <p class="ct-location-address">Singapore<br>Regional runner support</p>
+        <p class="ct-location-contact">Coaching inquiries and race guidance<br>Email: asia@forged-athletes.com</p>
+      </article>
+      <article class="ct-location-row" data-loc="australia">
+        <h3 class="ct-location-name">Australia Training Hub</h3>
+        <p class="ct-location-address">Melbourne, Australia<br>Regional runner support</p>
+        <p class="ct-location-contact">Training plans and runner workshops<br>Email: anz@forged-athletes.com</p>
+      </article>
+    </div>
+
+    <div class="ct-map-wrap">
+      <img class="ct-map-world" src="assets/images/worldmap.svg" alt="World map showing Forged Athletes contact and training locations">
+
+      <button class="ct-map-pin active" type="button" data-loc="toronto" style="left:27%; top:42%;" aria-label="Toronto Race Office"></button>
+      <div class="ct-map-tag" id="ctMapTag" style="left:27%; top:42%;" aria-hidden="true">Toronto Race Office <span>&#8226;</span></div>
+      <button class="ct-map-pin" type="button" data-loc="europe" style="left:51.6%; top:45.5%;" aria-label="Europe Training Hub"></button>
+      <button class="ct-map-pin" type="button" data-loc="singapore" style="left:76.9%; top:65.7%;" aria-label="Asia Training Hub"></button>
+      <button class="ct-map-pin" type="button" data-loc="australia" style="left:86%; top:86.9%;" aria-label="Australia Training Hub"></button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="sf-top">
+    <span class="sf-logo"><img src="assets/images/forge-athletics-logo.svg" alt="Forged Athletes logo"></span>
+    <div class="sf-contact"><a href="tel:+14165551968">416 555 1968</a><a href="mailto:race@forged-athletes.com">race@forged-athletes.com</a></div>
+  </div>
+  <div class="sf-divider"></div>
+  <div class="sf-main">
+    <div class="sf-intro"><p>Official training for a two-day city and country race<br>held once every ten years.</p><button class="sf-portal">2028 RACE LIST</button></div>
+    <nav class="sf-col"><div class="sf-col-head">Navigation</div><a href="index.html">The Race</a><a href="about.html">Our Story</a><a href="index.html#results">Champions</a><a href="contact.html">Contact</a></nav>
+    <nav class="sf-col"><div class="sf-col-head">Follow us</div><a href="#">Instagram</a><a href="#">Strava</a></nav>
+    <nav class="sf-col"><div class="sf-col-head">Legal</div><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></nav>
+  </div>
+  <div class="sf-bottom"><span>Copyright © Forged Athletes 2026</span><span class="sf-bottom-right">CITY · COUNTRY · ONE COMBINED TIME <a href="#" class="sf-top-link">Back to top ↑</a></span></div>
+  <div class="sf-bar"></div>
+</footer>
+
+<script src="script.js?v=5"></script>
+<script src="contact.js?v=3"></script>
+</body>
+</html>
